@@ -4,29 +4,6 @@
   <a href="https://open.spotify.com/user/9vjixe7lm4jgghmzj32h7f1b4"><img alt="Spotify" title="Spotify" src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=black"/></a>
 </p>
 
-
-<h1 align="center"> Hey there!</h1>
-
-<p align="center">I am a Front-End developer with 1 year of experience, I work with JavaScript, Css and Html. I have worked on the development of web pages and other more advanced and complex projects.</p>
-
-
-<h2 align="center">Interests</h2>
-
-<p align="center">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img alt="JavaScript" title="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/></a>
-  <a href="https://developer.mozilla.org/es/docs/Web/HTML"><img alt="HTML" title="HTML" src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img alt="CSS3" title="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3"/></a>
-</p>
-
-
-<h2 align="center">Contact me</h2>
-
-<p align="center">
-  <a href="https://x.com/messages/1671992829516689412-1671992829516689412?text="><img alt="Twitter" title="Twitter" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x" /></a>
-  <a href="mailto:ankus@ranky.xyz?subject=Hi%2057tr,%20i%20come%20from%20github%20and%20i%20need%20help%20in..."><img alt="Gmail" title="Gmail" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
-
 <h2 align="center">Profile statistics</h2>
 
 <p align="center">
